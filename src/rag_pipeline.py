@@ -21,7 +21,7 @@ class MedicalRAG:
         # Configure the Google Generative AI API key
         # IMPORTANT: Replace "YOUR_GOOGLE_API_KEY" with your actual Google API Key.
         # You can get one from Google AI Studio: https://aistudio.google.com/app/apikey
-        genai.configure(api_key="AIzaSyC7UsE8wC68hRnNZVcQtoIChkB4T3kVc-I") # <--- ADD THIS LINE AND REPLACE THE PLACEHOLDER
+        genai.configure(api_key="") # <--- ADD THIS LINE AND REPLACE THE PLACEHOLDER
 
         # Determine the device for the embedding model
         # Check if CUDA is available and use it, otherwise fall back to CPU
