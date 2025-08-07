@@ -1,13 +1,9 @@
 # .gitignore file
-
 # Python cache
 __pycache__/
-
 # Environment variables
 .env
-
 .venv
 
-
-
 data/
+medical_rag.index # <--- ADD THIS LINE
